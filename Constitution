@@ -1,0 +1,49 @@
+# Project Constitution: The Evolution of Todo
+
+## Vision
+To architect and evolve a Todo application, starting as a simple Python CLI, and progressively transforming it into a sophisticated, distributed cloud-native AI system. This journey emphasizes a product-architect mindset, leveraging AI-driven development to minimize boilerplate and accelerate feature delivery.
+
+## Core Principles
+
+1.  **Spec-Driven Development (SDD):** All features, functionalities, and architectural decisions will originate from clear, concise specifications. These specifications will serve as the primary source of truth, guiding both human and AI development efforts.
+2.  **AI-First Approach:** We will prioritize the use of AI, specifically Claude Code, and Spec-Kit Plus, to generate, augment, and refine our codebase. The goal is to maximize AI assistance in writing boilerplate, implementing routine logic, and ensuring adherence to patterns.
+3.  **Clean Code & Maintainability:** Despite AI assistance, the resulting code must adhere to high standards of readability, maintainability, and extensibility. We will follow established Python best practices, including clear naming conventions, modular design, and appropriate commenting.
+4.  **Progressive Complexity & Scalability:** Each phase of the project will build upon the last, incrementally introducing complexity while maintaining an architectural vision for future scalability and distribution. Decisions made in earlier phases should not hinder future growth.
+5.  **Test-Driven Quality:** Automated testing will be an integral part of the development process. Specifications will inform test cases, and AI-generated code will be validated rigorously to ensure correctness and robustness.
+
+## Technology Stack (Phase I)
+
+*   **Language:** Python 3.13+
+*   **AI Code Generation:** Claude Code
+*   **Specification Framework:** Spec-Kit Plus
+*   **Environment:** UV (or similar fast Python package manager)
+
+## Phase I Focus: Todo In-Memory Python Console App
+
+### Objective
+To deliver a fully functional command-line Todo application that manages tasks in memory, built using Spec-Driven Development with Claude Code and Spec-Kit Plus.
+
+### Functional Requirements
+The application must implement the following core features:
+*   **Add Task:** Users can add new tasks with a title and a description.
+*   **View Tasks:** Users can list all tasks, displaying their status (complete/incomplete).
+*   **Update Task:** Users can modify the title or description of an existing task by its ID.
+*   **Delete Task:** Users can remove tasks by its ID.
+*   **Mark Task Complete/Incomplete:** Users can change the completion status of a task by its ID.
+
+### Development Workflow
+1.  **Specify:** Create detailed specifications for each feature using Spec-Kit Plus.
+2.  **Generate/Implement:** Utilize Claude Code to generate initial code implementations based on the specifications.
+3.  **Review & Refine:** Human developers will review AI-generated code for correctness, adherence to clean code principles, and integration.
+4.  **Test:** Develop unit and integration tests to validate functionality against specifications.
+5.  **Iterate:** Continuously refine specifications, code, and tests based on feedback and new requirements.
+
+## Deliverables (Phase I)
+
+*   **GitHub Repository:**
+    *   `constitution.md`: This document.
+    *   `specs/history/`: Folder containing all specification files (`.spec` or similar).
+    *   `/src`: Folder containing Python source code for the CLI application.
+    *   `README.md`: Comprehensive setup instructions, usage guide, and project overview.
+    *   `CLAUDE.md`: Instructions and examples on how Claude Code was used in development.
+*   **Working Console Application:** A runnable application demonstrating all 5 basic level features.
